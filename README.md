@@ -24,7 +24,7 @@
 
 I'm a Full-Stack & DevOps Engineer passionate about designing, developing, deploying and maintaining modern software systems.
 
-My interests span the entire software development lifecycle — from building responsive frontend applications and robust backend APIs to containerization, infrastructure management, automation and application security.
+My interests span the entire software development lifecycle from building responsive frontend applications and robust backend APIs to containerization, infrastructure management, automation and application security.
 
 I enjoy solving real-world problems through technology, building reliable systems and continuously exploring better ways to develop and deploy software.
 
